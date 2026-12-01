@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="TAMUT Website Tests">
+    <test name="Five Navigation Tests">
+        <classes>
+            <class name="testing.demo.tamut.tests.VisitUsTest"/>
+            <class name="testing.demo.tamut.tests.ComputerScienceSearchTest"/>
+            <class name="testing.demo.tamut.tests.AcademicsNavigationTest"/>
+            <class name="testing.demo.tamut.tests.WomenSearchTest"/>
+            <class name="testing.demo.tamut.tests.AlumniNavigationTest"/>
+        </classes>
+    </test>
+</suite>
